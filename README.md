@@ -134,13 +134,15 @@ The project demonstrates important Java concepts:
 Add your actual project screenshots here after capturing them.
 
 ### Start Menu
-![MazeChase Start Menu](screenshots/start-menu.png)
+<img width="815" height="917" alt="image" src="https://github.com/user-attachments/assets/872eb0d2-5af0-43ae-bff5-11babb47eed3" />
 
 ### Gameplay
-![MazeChase Gameplay](screenshots/gameplay.png)
+<img width="782" height="887" alt="image" src="https://github.com/user-attachments/assets/76566b25-f6eb-4973-9fd0-577dbaebb53c" />
+
 
 ### Game Over Screen
-![MazeChase Game Over](screenshots/game-over.png)
+<img width="800" height="897" alt="image" src="https://github.com/user-attachments/assets/a63d445d-ce64-4d90-b93b-40ae2879110c" />
+
 
 ## 🎯 Project Objective
 
@@ -148,9 +150,9 @@ The main objective of MazeChase is to develop an interactive maze-based arcade g
 
 ## 👩‍💻 Author
 
-**Your Name**
+VINUTHNA TOLETI
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/Vinuthna-Toleti
 
 ## 📜 License
 
