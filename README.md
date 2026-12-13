@@ -134,14 +134,13 @@ The project demonstrates important Java concepts:
 Add your actual project screenshots here after capturing them.
 
 ### Start Menu
-<img width="815" height="917" alt="image" src="https://github.com/user-attachments/assets/872eb0d2-5af0-43ae-bff5-11babb47eed3" />
+<img width="782" height="892" alt="image" src="https://github.com/user-attachments/assets/960fd2b8-048a-4832-8e1f-b096d1be8189" />
 
 ### Gameplay
-<img width="782" height="887" alt="image" src="https://github.com/user-attachments/assets/76566b25-f6eb-4973-9fd0-577dbaebb53c" />
-
+<img width="762" height="903" alt="image" src="https://github.com/user-attachments/assets/4a6aecd4-5b84-425a-a4ab-a0d8da57fc6f" />
 
 ### Game Over Screen
-<img width="800" height="897" alt="image" src="https://github.com/user-attachments/assets/a63d445d-ce64-4d90-b93b-40ae2879110c" />
+<img width="777" height="865" alt="image" src="https://github.com/user-attachments/assets/386b3d09-b0e6-4fd5-9d2c-315aac313b01" />
 
 
 ## 🎯 Project Objective
