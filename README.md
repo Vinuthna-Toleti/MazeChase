@@ -2,7 +2,7 @@
 
 MazeChase is a classic Pac-Man-inspired arcade game developed using Java. The game allows players to control Pac-Man through a maze, collect food items, avoid ghosts, and achieve the highest possible score.
 
-The application includes a start menu, keyboard controls, ghost movement, score tracking, high-score saving, and game-ending options. It is developed using Java Swing and AWT for the graphical user interface.
+The application includes a start menu, keyboard controls, ghost movement, score tracking, high-score saving, and game-ending options. The project is built using **Core Java, Java Swing, and AWT. Java Swing and AWT **are used to create the graphical user interface, while Java handles the game logic, player movement, and interactions..
 
 ## 🚀 Features
 
